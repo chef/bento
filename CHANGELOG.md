@@ -53,6 +53,7 @@ Markdown table generated at <https://www.tablesgenerator.com/markdown_tables#>
 ## [unreleased] (2026-06-04)
 
 - Allocate all LVM available space to root volume on Ubuntu boxes
+- Fix 2 minute boot delay on Ubuntu boxes caused by conflicting netplan configs (#1709)
 
 ## [5.1.0] (2026-06-04)
 
